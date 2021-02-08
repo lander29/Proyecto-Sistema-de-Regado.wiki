@@ -21,9 +21,7 @@ Por ejemplo: Tenemos definido que cuando el sensor de temperatura note que baja 
  - Motobomba 
  - Rele 5v
  - Fotoresistor
- - I2C
  - Tubos
- - Válvulas
  - Raspberry pi 3 B+
  - MQTT
  - Node-RED
