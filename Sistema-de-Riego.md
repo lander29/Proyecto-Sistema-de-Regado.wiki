@@ -1,1 +1,1 @@
-![Arduino] (https://images.app.goo.gl/Krd8qGVYAZpvSJMT8)
+![Sistema de Riego](https://www.hwlibre.com/wp-content/uploads/2019/08/montaje-sistema-riego-automatico-arduino.png)
