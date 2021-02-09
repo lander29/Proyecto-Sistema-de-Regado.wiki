@@ -17,10 +17,18 @@ Por ejemplo: Tenemos definido que cuando el sensor de temperatura note que baja 
  - Arduino NANO
  - Protoboard
  - Sensor de Humedad (YL - 69)
+![YL](https://maxelectronica.cl/2713/sensor-de-humedad-de-suelo-modelo-yl-38-y-sonda-yl-69.jpg)
+
  - Sensor de Temperatura (DHT11)
+
+![DHT11](https://www.dhresource.com/0x0/f2/albu/g5/M01/31/E4/rBVaI1nMZ0OABUG9AATvkHWc5ZY128.jpg)
  - Motobomba 
  - Rele 5v
+![rele](https://cemcables.com/2132-large_default/rele-5v-dc-2-contactos.jpg)
+
  - Fotoresistor
+
+![LDR](https://cdn.shopify.com/s/files/1/0557/2945/products/LDR_x700.jpg?v=1543599244)
  - Tubos
  - Raspberry pi 3 B+
  - MQTT
