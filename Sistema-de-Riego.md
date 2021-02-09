@@ -6,7 +6,7 @@ Para este proyecto vamos a usar 4 sensores de humedad, 1 sensor de temperatura, 
 
 Con ayuda de MQTT, NodeRed y NodeMCU hemos hecho un servidor donde llegarán todos los datos que recibamos y desde la página web que nos han diseñado podremos hacer cambios en los datos y podremos regar las plantas cuando queramos indistintamente sea una planta, dos o las cuatro. 
 
-![Node RED](https://lh3.googleusercontent.com/proxy/3Cnxm1JpSfZbwNI-HGrV-_MTpXTAWPuL-nfSZP08ceSWVpzslsMaBBwA-WYJY3wlMkJU1nbhEY70weUYBWe8DLKUgbr9yy2oeI2WeY_0LwibJMvA5bvI6wZrINNQCBssLWpx9klsun-jpHpsxKAG8DjaVAZZwnUbQw5IUNZ1S9Dj6uEV87hZfX2e)
+![Node RED](https://2.bp.blogspot.com/-y_MFrFV9gk0/WCUUJZAuG2I/AAAAAAAAC28/Z2C--Gr4iyYXqMU1mhvZsT1nhJ3OyayoQCLcB/s1600/nodes.JPG)
 
 Por ejemplo: Tenemos definido que cuando el sensor de temperatura note que baja más de 20° riegue (también se puede hacer con las variables de la humedad), pues desde el teléfono podremos cambiar esas variables y poner que cuando esté a 22° riegue. También otro ejemplo sería que una de las plantas esté “seca” y manualmente poder regar la planta sin tener que esperar a que pase el periodo de tiempo para el siguiente riego y eso lo haríamos con la ayuda de las válvulas que nos haría la función de un relé (deja pasar el agua o no).
 
