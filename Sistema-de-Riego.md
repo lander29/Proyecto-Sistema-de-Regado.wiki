@@ -29,3 +29,5 @@ Por ejemplo: Tenemos definido que cuando el sensor de temperatura note que baja 
  - Pantalla Raspberry pi táctil
 
 ![Materiales](https://ae01.alicdn.com/kf/Ha5efc22088e047358f5530d4813e889eG.jpg?width=1360&height=1360&hash=2720)
+
+![Ardu Nano](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrVMlVs2jiMYDlWJXXc8zDGTxShlFnzQg-cg&usqp=CAU)
